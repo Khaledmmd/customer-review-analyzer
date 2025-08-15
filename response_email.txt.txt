@@ -1,0 +1,44 @@
+Customer Review Analysis Report
+==================================================
+
+review:
+I bought this phone a week ago, and the experience was disappointing. 
+First, it arrived two weeks late. 
+Second, when I opened the box, I found a large scratch on the screen. 
+I tried contacting customer support, but the response was very slow — it took three days to reply. 
+When I sent photos, they said they’d send a replacement, but after five days, I still haven’t received anything. 
+I wouldn’t recommend buying from this store at all. 
+The product itself is technically good, but the delivery and customer service are terrible.
+ 
+
+Analysis:
+Here is the JSON object analyzing the customer review:
+
+```
+{
+  "sentiment": "negative",
+  "keywords": ["late delivery", "scratch on screen", "slow customer support", "no replacement received"],
+  "summary": "The customer had a disappointing experience with their phone purchase due to late delivery, a damaged product, and poor customer service."
+}
+```
+
+Let me break down my thought process:
+
+* Sentiment: The customer explicitly states that the experience was "disappointing" and that they "wouldn't recommend buying from this store at all", which indicates a strong negative sentiment.
+* Keywords: I identified the specific issues mentioned in the review, which are:
+	+ Late delivery (two weeks late)
+	+ Scratch on the screen
+	+ Slow customer support (three-day response time)
+	+ No replacement received (after five days)
+* Summary: I condensed the main issues into a single sentence that captures the essence of the customer's complaint.
+
+response:
+Here is a professional and polite customer service response:
+
+Dear valued customer,
+
+We apologize for the disappointing experience you've had with your recent purchase. We're sorry to hear that your phone arrived late and with a scratch on the screen. We're also frustrated that our initial response to your concern was slow. We're committing to investigating this issue immediately. We'd like to offer you a free replacement and ensure it's delivered promptly. To proceed, could you please provide your order number? We appreciate your patience and cooperation.
+
+Best regards,
+Customer Support Team, YourOnlineStore
+
